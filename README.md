@@ -2,7 +2,7 @@
 
 **Full-stack developer and MSc Artificial Intelligence student at the University of Verona, Italy**
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge)](https://gautam-parmar-portfolio.vercel.app/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-111827?style=for-the-badge)](https://gautam-portfolio-phi.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/gautam-parmar-728a381ba/)
 
 ## 💫 About Me
