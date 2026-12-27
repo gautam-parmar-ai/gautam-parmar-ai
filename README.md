@@ -23,6 +23,7 @@
 
 ## 🌍 Open Source
  
+- [**Jenkins DORA Metrics plugin #116**](https://github.com/jenkinsci/pipeline-dora-metrics-plugin/pull/116): moved 30 of 36 tests off a full Jenkins server, cutting the run time from 226 to 34 seconds in the maintainer's own check (Java, JUnit 5)
 - [**AiStack #51**](https://github.com/Sandipxg/AiStack/pull/51): fixed a search shortcut that interrupted people using dropdowns and editable fields (React, TypeScript)
 - [**Spring Check #145**](https://github.com/Siddardha-CH/spring-check/pull/145): added a rule that finds `@Transactional` on `final` methods, where Spring ignores it (Java, Spring Boot)
 
