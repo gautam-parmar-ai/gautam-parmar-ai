@@ -21,6 +21,11 @@
 | [**BG Removal**](https://github.com/gautam-parmar-ai/Bg-removal) · [Demo](https://gp-bg-removal.vercel.app/) | Image background remover with accounts and credits | React, Node.js, MongoDB |
 | [**Sicilia Collection**](https://github.com/gautam-parmar-ai/SiciliaCollection) · [Demo](https://sicilia-collection.vercel.app) | Fashion store with an admin dashboard | React, Node.js, MongoDB, Stripe |
 
+## 🌍 Open Source
+ 
+- [**AiStack #51**](https://github.com/Sandipxg/AiStack/pull/51): fixed a search shortcut that interrupted people using dropdowns and editable fields (React, TypeScript)
+- [**Spring Check #145**](https://github.com/Siddardha-CH/spring-check/pull/145): added a rule that finds `@Transactional` on `final` methods, where Spring ignores it (Java, Spring Boot)
+
 ## 💻 Tech Stack
 
 **Languages and web**
